@@ -1,0 +1,13 @@
+//Substraction of two number
+
+#include<stdio.h>
+ 
+ int main()
+ {
+    int a,b,c;
+    printf("enter two value:");
+    scanf("%d%d", &a,&b);
+    c=a-b;
+    printf("\nsubtract=%d", c);
+    return 0;
+ }
